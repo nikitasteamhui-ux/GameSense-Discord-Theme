@@ -1,0 +1,135 @@
+/**
+ * @name GameSense Style
+ * @author piskostroi0344
+ * @description Dark retro menu theme with multi-layer frame and top gradient bar.
+ * @version 1.0.0
+ * @source https://github.com/piskostroi0344/GameSense-Discord-Theme
+ */
+
+:root {
+    --gs-accent: #95d025;
+    --gs-bg-outer: #0a0a0a;
+    --gs-bg-main: #171717;
+    --gs-bg-sidebar: #0e0e0e;
+    --gs-bg-input: #1f1f1f;
+    --gs-border-dark: #000000;
+    --gs-border-mid: #2c2c2c;
+    --gs-border-light: #3c3c3c;
+    --gs-rainbow: linear-gradient(90deg, #37b0da 0%, #c840a8 50%, #cde032 100%);
+}
+
+*, *::before, *::after {
+    border-radius: 0px !important;
+}
+
+html, body {
+    background: #0c0c0c !important;
+    overflow: hidden !important;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    top: 6px !important;
+    left: 6px !important;
+    right: 6px !important;
+    height: 2px !important;
+    background: var(--gs-rainbow) !important;
+    z-index: 2147483647 !important;
+    pointer-events: none !important;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    pointer-events: none !important;
+    z-index: 2147483646 !important;
+    border: 1px solid var(--gs-border-dark) !important;
+    box-shadow:
+        inset 0 0 0 1px var(--gs-border-light),
+        inset 0 0 0 4px #232323,
+        inset 0 0 0 5px var(--gs-border-light),
+        inset 0 0 0 6px var(--gs-border-dark) !important;
+    box-sizing: border-box !important;
+}
+
+#app-mount {
+    position: relative !important;
+    padding: 7px 6px 6px 6px !important;
+    background: var(--gs-bg-outer) !important;
+    box-sizing: border-box !important;
+}
+
+.theme-dark {
+    --background-primary: var(--gs-bg-main) !important;
+    --background-secondary: var(--gs-bg-sidebar) !important;
+    --background-secondary-alt: #0b0b0b !important;
+    --background-tertiary: var(--gs-bg-outer) !important;
+    --background-floating: #111111 !important;
+    --channeltextarea-background: var(--gs-bg-input) !important;
+    --background-accent: var(--gs-accent) !important;
+    --brand-experiment: var(--gs-accent) !important;
+    --text-normal: #d4d4d4 !important;
+    --text-muted: #7a7a7a !important;
+    --interactive-normal: #8f8f8f !important;
+    --interactive-hover: #e5e5e5 !important;
+    --interactive-active: #ffffff !important;
+    --background-modifier-selected: rgba(149, 208, 37, 0.14) !important;
+    --background-modifier-hover: rgba(255, 255, 255, 0.04) !important;
+}
+
+nav[class*="guilds_"],
+div[class*="sidebar_"],
+main[class*="chatContent_"],
+aside[class*="membersWrap_"],
+div[class*="contentRegion_"] {
+    border: 1px solid var(--gs-border-mid) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-border-dark) !important;
+    margin: 2px !important;
+    background-color: var(--gs-bg-main) !important;
+}
+
+div[class*="card_"],
+div[class*="cardPrimary_"] {
+    background-color: #141414 !important;
+    border: 1px solid var(--gs-border-mid) !important;
+    box-shadow: inset 0 0 0 1px var(--gs-border-dark) !important;
+}
+
+div[class*="selected_"][class*="tab_"],
+div[class*="item_"][aria-selected="true"] {
+    border-bottom-color: var(--gs-accent) !important;
+    color: var(--gs-accent) !important;
+}
+
+li[class*="containerDefault_"] div[class*="selected_"] {
+    background-color: #1c1c1c !important;
+    border: 1px solid var(--gs-border-mid) !important;
+    border-left: 2px solid var(--gs-accent) !important;
+}
+
+div[class*="root_"][role="dialog"],
+div[class*="menu_"][role="menu"],
+div[class*="layer_"] div[class*="container_"][class*="popout_"] {
+    border: 1px solid var(--gs-border-dark) !important;
+    outline: 1px solid var(--gs-border-light) !important;
+    outline-offset: -2px !important;
+    box-shadow:
+        inset 0 0 0 3px #1d1d1d,
+        inset 0 0 0 4px var(--gs-border-dark),
+        0 8px 24px rgba(0, 0, 0, 0.85) !important;
+    background-color: var(--gs-bg-main) !important;
+}
+
+span[class*="unread_"],
+div[class*="numberBadge_"],
+div[class*="newMessagesBar_"] {
+    background-color: var(--gs-accent) !important;
+    color: #000000 !important;
+    font-weight: bold !important;
+    border: 1px solid var(--gs-border-dark) !important;
+}
